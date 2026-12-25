@@ -15,7 +15,11 @@ I build local-first tools and clean, minimal apps that fix annoying workflows �
 | Project | What it is |
 |---|---|
 | [resolve-kit](https://github.com/virk404/resolve-kit) | Local video-automation toolkit for DaVinci Resolve 21 (free-friendly): one click-only studio app, CLI tools and in-Resolve menu scripts. |
-| More coming soon | Small local-first tools that make everyday workflows simpler. |
+
+## Work with me
+
+- **Freelance & custom work** — video editing, UI/UX design, web development, or custom ResolveKit tools for your channel or studio. Open an issue on [resolve-kit](https://github.com/virk404/resolve-kit/issues) or reach out on GitHub.
+- **Sponsor** — if my tools save you time, you can [sponsor my work](https://github.com/sponsors/virk404).
 
 ## Toolbox
 
