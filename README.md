@@ -1,16 +1,26 @@
-## Hi there 👋
+# virk404
 
-<!--
-**virk404/virk404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Video editor · UI/UX designer · Web developer**
 
-Here are some ideas to get you started:
+I build local-first tools and clean, minimal apps that fix annoying workflows — from video editing to everyday web utilities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **Video editing** — short-form edits, captions, pacing and post-production. My flagship toolkit **ResolveKit** packs 15 tools for DaVinci Resolve: styled captions, speed ramps, rotoscope, autocut, reframe, audio, color, B-roll, QC and delivery.
+- **UI/UX design** — flat, graphite interfaces, one accent colour, clear hierarchy, zero clutter.
+- **Web development** — Python, JavaScript and local-first architecture. No cloud APIs, no accounts, no tracking — everything runs on your machine.
+
+## Featured projects
+
+| Project | What it is |
+|---|---|
+| [resolve-kit](https://github.com/virk404/resolve-kit) | Local video-automation toolkit for DaVinci Resolve 21 (free-friendly): one click-only studio app, CLI tools and in-Resolve menu scripts. |
+| More coming soon | Small local-first tools that make everyday workflows simpler. |
+
+## Toolbox
+
+`Python` · `JavaScript` · `HTML` · `CSS` · `FFmpeg` · `DaVinci Resolve` · `Git`
+
+---
+
+<sub>Building things that just work — locally.</sub>
