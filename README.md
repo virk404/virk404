@@ -4,13 +4,27 @@
 
 No cloud, no accounts, no tracking. If a tool can run on your machine, it should.
 
-## Currently building
+![Local-first](https://img.shields.io/badge/local--first-100%25-2ea043)
+![Windows](https://img.shields.io/badge/platform-Windows-0b7ad4)
+![No cloud](https://img.shields.io/badge/cloud-none-lightgrey)
+![No tracking](https://img.shields.io/badge/tracking-none-lightgrey)
 
-### [ResolveKit](https://github.com/virk404/resolve-kit)
+## Featured projects
 
-Local helpers for DaVinci Resolve 21 free on Windows: captions in English, Hinglish and Punjabi, silence cutting, vertical reframes, audio clean-up, colour looks, quality checks and exports.
+| Project | What it does | Stack |
+|---|---|---|
+| **[Prune](https://github.com/virk404/prune)** | Clean up your digital life, privately. Finds duplicate files, photo clutter, metadata leaks and inbox noise, gives one Digital Clutter Score, and quarantines what you pick — nothing deleted, everything undoable. | Python · HTML/CSS/JS · Windows |
+| **[ResolveKit](https://github.com/virk404/resolve-kit)** | Local DaVinci Resolve helpers for Windows: English/Hinglish/Punjabi captions written the way people actually type them, silence cutting, reframes, audio, colour, QC and exports. | Python · FFmpeg · Whisper · Windows |
 
-The hook: everyday Hindi written the way people actually type it — *namaste doston*, *kya*, *video editing* — not robotic transliteration.
+## Toolbox
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## How I build
 
@@ -21,13 +35,7 @@ The hook: everyday Hindi written the way people actually type it — *namaste do
 
 ## Work with me
 
-- **Custom tools:** automation for a creator, studio, or small team workflow. Open an issue on the relevant repo.
-- **Sponsor:** if a tool saves you time, you can [sponsor my work](https://github.com/sponsors/virk404).
+- Custom tools: automation for a creator, studio, or small team workflow. Open an issue on the relevant repo.
+- Sponsor: if a tool saves you time, you can [sponsor my work](https://github.com/sponsors/virk404).
 
-## Toolbox
-
-`Python` · `JavaScript` · `HTML` · `CSS` · `FFmpeg` · `Windows` · `Git`
-
----
-
-Building things that just work — locally.
+*Building things that just work — locally.*
