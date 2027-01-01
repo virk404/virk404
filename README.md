@@ -13,6 +13,7 @@ No cloud, no accounts, no tracking. If a tool can run on your machine, it should
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[agentdot](https://github.com/virk404/agentdot)** | One home for your AI agent skills. Scan, backup, sync with diff preview, and rollback across Claude Code, Codex, Cursor and more. Local-first, secrets skipped. | Python · CLI |
 | **[Prune](https://github.com/virk404/prune)** | Clean up your digital life, privately. Finds duplicate files, photo clutter, metadata leaks and inbox noise, gives one Digital Clutter Score, and quarantines what you pick — nothing deleted, everything undoable. | Python · HTML/CSS/JS · Windows |
 | **[ResolveKit](https://github.com/virk404/resolve-kit)** | Local DaVinci Resolve helpers for Windows: English/Hinglish/Punjabi captions written the way people actually type them, silence cutting, reframes, audio, colour, QC and exports. | Python · FFmpeg · Whisper · Windows |
 | **[Fresh Pack](https://github.com/virk404/fresh-pack)** | GitHub Trending as a daily trading-card pack. Open today's pack of 5 fresh rising repos, collect the Legendary, keep your binder and streak. | JavaScript · GitHub Pages |
